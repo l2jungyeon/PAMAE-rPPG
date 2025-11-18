@@ -10,7 +10,9 @@
 ## :wrench: Setup
 
 1.  `bash setup.sh`
+
 2.  `conda activate rppg-toolbox`
+
 3.  `pip install -r ./requirements.txt`
 
 ---
